@@ -1,0 +1,6 @@
+pyqt5
+pywin32
+pygetwindow
+pillow
+pyautogui
+pyinstaller

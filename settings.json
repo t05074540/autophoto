@@ -1,0 +1,20 @@
+{
+    "save_path": "C:/9520test/9520photo/screenshots",
+    "interval": 300,
+    "window_1_title": "iGMP6-HGM9520N/HV  V6.6.2.7 - [数据显示1]",
+    "window_2_title": "iGMP6-HGM9520N/HV  V6.6.2.7 - [数据显示2]",
+    "window_1_crop": {
+        "enabled": true,
+        "x": 330,
+        "y": 80,
+        "w": 850,
+        "h": 600
+    },
+    "window_2_crop": {
+        "enabled": true,
+        "x": 280,
+        "y": 80,
+        "w": 520,
+        "h": 230
+    }
+}
